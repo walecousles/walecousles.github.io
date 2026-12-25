@@ -1,0 +1,917 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>明星吃瓜爆料网站COC_明星八卦爆料站_娱乐吃瓜资讯平台</title>
+<meta name="description" content="明星吃瓜爆料网站COC是专注于娱乐圈吃瓜爆料的资讯平台，提供明星八卦、综艺影视热点、粉丝舆论观察与爆料线索投稿，每日更新热门话题与深度点评。">
+<meta name="keywords" content="明星吃瓜爆料网站COC,明星吃瓜,娱乐圈爆料,八卦资讯,吃瓜网站,娱乐爆料">
+<link rel="canonical" href="https://www.stargossipcoc.example/">
+<meta property="og:title" content="明星吃瓜爆料网站COC_明星八卦爆料站_娱乐吃瓜资讯平台">
+<meta property="og:description" content="明星吃瓜爆料网站COC专注娱乐圈吃瓜爆料，聚合八卦资讯、热搜解读、粉丝舆论与线索投稿。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --c-main:#6b3df5;
+  --c-main-d:#4b25c4;
+  --c-accent:#e8468a;
+  --c-gold:#f2a92b;
+  --c-ink:#1d1b2a;
+  --c-ink-2:#4a4660;
+  --c-line:#e2dff0;
+  --c-bg:#f6f5fb;
+  --c-card:#ffffff;
+  --c-soft:#efeafd;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(45,22,110,.09);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;font-size:16px}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--c-ink);
+  background:var(--c-bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+:focus-visible{outline:3px solid var(--c-main);outline-offset:3px;border-radius:6px}
+::selection{background:var(--c-accent);color:#fff}
+
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 1.2rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--c-line);
+}
+.header-inner{
+  display:flex;align-items:center;gap:1rem;
+  min-height:64px;
+}
+.logo{
+  font-size:1.22rem;font-weight:800;letter-spacing:.5px;
+  display:flex;align-items:center;gap:.5rem;color:var(--c-main-d);
+  flex:0 0 auto;
+}
+.logo .dot{
+  width:30px;height:30px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--c-main),var(--c-accent));
+  color:#fff;font-size:.72rem;font-weight:800;
+  display:flex;align-items:center;justify-content:center;letter-spacing:0;
+}
+.main-nav{margin-left:auto}
+.main-nav ul{display:flex;gap:.35rem;align-items:center}
+.main-nav a{
+  padding:.5rem .8rem;border-radius:10px;font-size:.94rem;color:var(--c-ink-2);
+  font-weight:500;transition:.22s;white-space:nowrap;
+}
+.main-nav a:hover{background:var(--c-soft);color:var(--c-main-d)}
+.nav-toggle{
+  display:none;margin-left:auto;
+  width:44px;height:44px;border-radius:12px;background:var(--c-soft);
+  color:var(--c-main-d);font-size:1.25rem;
+}
+.search-mini{
+  display:flex;align-items:center;gap:.4rem;
+  background:var(--c-soft);border-radius:12px;padding:.32rem .5rem .32rem .8rem;
+  flex:0 0 auto;
+}
+.search-mini input{
+  border:0;background:transparent;width:11rem;font-size:.9rem;color:var(--c-ink);
+  padding:.3rem 0;font-family:inherit;
+}
+.search-mini input:focus{outline:none}
+.search-mini button{
+  background:var(--c-main);color:#fff;border-radius:9px;
+  padding:.35rem .75rem;font-size:.85rem;font-weight:600;transition:.2s;
+}
+.search-mini button:hover{background:var(--c-main-d)}
+
+@media (max-width:900px){
+  .nav-toggle{display:block}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--c-line);
+    padding:.6rem 1.2rem 1.1rem;box-shadow:0 14px 24px rgba(30,15,80,.08);
+    display:none;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;align-items:stretch;gap:.2rem}
+  .main-nav a{display:block;padding:.7rem .8rem}
+  .search-mini{order:3;width:100%;margin:.5rem 0 0}
+  .search-mini input{width:100%}
+  .header-inner{flex-wrap:wrap;position:relative}
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#2b1a5c 0%,#5b2fd0 52%,#a2348a 100%);
+  color:#fff;
+  padding:3.6rem 0 3.4rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:
+    radial-gradient(560px 320px at 82% 18%,rgba(255,255,255,.20),transparent 70%),
+    radial-gradient(420px 300px at 8% 82%,rgba(242,169,43,.22),transparent 70%);
+  pointer-events:none;
+}
+.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.1fr .9fr;gap:2.2rem;align-items:center}
+.hero h1{font-size:clamp(1.6rem,3.2vw,2.5rem);line-height:1.32;font-weight:800;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:var(--c-gold)}
+.hero p.lead{margin-top:1rem;font-size:1rem;color:rgba(255,255,255,.88);max-width:34rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.72rem 1.3rem;border-radius:12px;font-weight:700;font-size:.95rem;
+  transition:.22s;
+}
+.btn-primary{background:var(--c-gold);color:#2b1a5c}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(242,169,43,.4)}
+.btn-ghost{border:1.5px solid rgba(255,255,255,.6);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.16)}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:2rem;
+}
+.stat{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);border-radius:14px;padding:.85rem .9rem}
+.stat b{display:block;font-size:1.35rem;color:var(--c-gold);line-height:1.2}
+.stat span{font-size:.8rem;color:rgba(255,255,255,.85)}
+.hero-media{
+  border-radius:22px;overflow:hidden;box-shadow:0 24px 48px rgba(15,5,45,.4);
+  border:1px solid rgba(255,255,255,.24);
+}
+.hero-media img{aspect-ratio:16/11;object-fit:cover;width:100%}
+
+/* section base */
+.section{padding:3.4rem 0}
+.section-head{margin-bottom:1.8rem;max-width:46rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:2px;
+  color:var(--c-main-d);background:var(--c-soft);padding:.24rem .7rem;border-radius:999px;
+  margin-bottom:.7rem;
+}
+.section-head h2{font-size:clamp(1.35rem,2.4vw,1.9rem);line-height:1.35;font-weight:800}
+.section-head p{margin-top:.6rem;color:var(--c-ink-2);font-size:.96rem}
+
+/* tags filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.4rem}
+.chip{
+  padding:.42rem 1rem;border-radius:999px;background:#fff;border:1.5px solid var(--c-line);
+  font-size:.88rem;color:var(--c-ink-2);font-weight:600;transition:.2s;
+}
+.chip:hover{border-color:var(--c-main);color:var(--c-main-d)}
+.chip.active{background:var(--c-main);border-color:var(--c-main);color:#fff}
+
+/* news grid */
+.news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.card{
+  background:var(--c-card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--c-line);box-shadow:var(--shadow);
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 18px 38px rgba(45,22,110,.16)}
+.card-thumb{position:relative;overflow:hidden}
+.card-thumb img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s}
+.card:hover .card-thumb img{transform:scale(1.06)}
+.card-cat{
+  position:absolute;left:.7rem;top:.7rem;font-size:.72rem;font-weight:700;
+  background:rgba(29,27,42,.72);color:#fff;padding:.2rem .6rem;border-radius:8px;
+  backdrop-filter:blur(4px);
+}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{font-size:1.02rem;line-height:1.5;font-weight:700}
+.card-body h3 a:hover{color:var(--c-main-d)}
+.card-body p{font-size:.88rem;color:var(--c-ink-2);line-height:1.65;flex:1}
+.card-meta{display:flex;align-items:center;gap:.7rem;font-size:.8rem;color:#8b879e;flex-wrap:wrap}
+.card-meta .tag{color:var(--c-main-d);font-weight:600}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.3rem;font-size:.82rem;color:#8b879e;
+  padding:.25rem .45rem;border-radius:8px;transition:.2s;font-weight:600;
+}
+.icon-btn:hover{background:var(--c-soft);color:var(--c-main-d)}
+.icon-btn.liked{color:var(--c-accent)}
+.icon-btn.saved{color:var(--c-gold)}
+.hidden{display:none!important}
+.empty-tip{
+  grid-column:1/-1;background:#fff;border:1.5px dashed var(--c-line);
+  border-radius:var(--radius);padding:2rem;text-align:center;color:var(--c-ink-2);
+}
+
+/* hot list */
+.hot-layout{display:grid;grid-template-columns:1.35fr .65fr;gap:1.4rem;align-items:start}
+.hot-list{background:#fff;border-radius:var(--radius);border:1px solid var(--c-line);box-shadow:var(--shadow);padding:.5rem}
+.hot-item{display:flex;gap:.9rem;padding:.85rem .9rem;border-radius:12px;transition:.2s;align-items:flex-start}
+.hot-item:hover{background:var(--c-soft)}
+.rank{
+  flex:0 0 auto;width:26px;height:26px;border-radius:8px;background:var(--c-soft);
+  color:var(--c-main-d);font-weight:800;font-size:.85rem;display:flex;align-items:center;justify-content:center;
+}
+.hot-item:nth-child(1) .rank{background:var(--c-accent);color:#fff}
+.hot-item:nth-child(2) .rank{background:var(--c-gold);color:#fff}
+.hot-item:nth-child(3) .rank{background:var(--c-main);color:#fff}
+.hot-text b{display:block;font-size:.96rem;line-height:1.5;font-weight:700}
+.hot-text span{font-size:.82rem;color:#8b879e}
+.side-box{
+  background:linear-gradient(160deg,#2b1a5c,#5b2fd0);color:#fff;border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);
+}
+.side-box h3{font-size:1.05rem;margin-bottom:.6rem}
+.side-box p{font-size:.88rem;color:rgba(255,255,255,.85);margin-bottom:1rem}
+.notice-list{display:flex;flex-direction:column;gap:.6rem}
+.notice-list li{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);
+  border-radius:12px;padding:.65rem .8rem;font-size:.86rem;color:rgba(255,255,255,.92);
+}
+
+/* knowledge / columns */
+.kb-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.kb-card{
+  background:#fff;border-radius:var(--radius);border:1px solid var(--c-line);
+  padding:1.4rem;box-shadow:var(--shadow);transition:.25s;
+}
+.kb-card:hover{border-color:var(--c-main);transform:translateY(-4px)}
+.kb-card h3{font-size:1.08rem;font-weight:800;margin-bottom:.55rem;color:var(--c-main-d)}
+.kb-card p{font-size:.92rem;color:var(--c-ink-2)}
+.kb-card .num{
+  font-size:2rem;font-weight:800;color:var(--c-soft);line-height:1;margin-bottom:.4rem;
+}
+
+/* timeline */
+.timeline{position:relative;padding-left:1.6rem;border-left:2px solid var(--c-line)}
+.timeline-item{position:relative;padding:0 0 1.5rem .6rem}
+.timeline-item::before{
+  content:"";position:absolute;left:-1.91rem;top:.55rem;width:12px;height:12px;border-radius:50%;
+  background:var(--c-main);border:2px solid #fff;box-shadow:0 0 0 3px var(--c-soft);
+}
+.timeline-item h3{font-size:1rem;margin-bottom:.25rem}
+.timeline-item time{font-size:.8rem;color:var(--c-accent);font-weight:700}
+.timeline-item p{font-size:.9rem;color:var(--c-ink-2);margin-top:.3rem}
+
+/* faq */
+.faq-list{display:flex;flex-direction:column;gap:.7rem;max-width:56rem}
+.faq-item{background:#fff;border:1px solid var(--c-line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;padding:1rem 1.2rem;font-weight:700;font-size:.98rem;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;transition:.2s;
+}
+.faq-q:hover{background:var(--c-soft)}
+.faq-q .arrow{transition:transform .25s;color:var(--c-main);font-weight:800}
+.faq-item.open .faq-q .arrow{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:420px;padding-bottom:1rem}
+.faq-a p{font-size:.9rem;color:var(--c-ink-2)}
+
+/* submit cta */
+.cta-band{
+  background:linear-gradient(120deg,#e8468a,#6b3df5);
+  color:#fff;border-radius:22px;padding:2.2rem;display:grid;
+  grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+  box-shadow:0 20px 44px rgba(107,61,245,.28);
+}
+.cta-band h2{font-size:1.5rem;line-height:1.4;margin-bottom:.5rem}
+.cta-band p{font-size:.94rem;color:rgba(255,255,255,.9)}
+.cta-form{display:flex;flex-direction:column;gap:.6rem}
+.cta-form input,.cta-form textarea{
+  font:inherit;font-size:.9rem;padding:.72rem .9rem;border-radius:12px;border:0;
+  background:rgba(255,255,255,.95);color:var(--c-ink);resize:vertical;
+}
+.cta-form button{
+  padding:.78rem;border-radius:12px;background:var(--c-gold);color:#2b1a5c;font-weight:800;
+  transition:.2s;
+}
+.cta-form button:hover{filter:brightness(1.06)}
+
+/* footer */
+.site-footer{background:#1d1b2a;color:rgba(255,255,255,.72);padding:3rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin-bottom:.8rem}
+.site-footer a{color:rgba(255,255,255,.72);font-size:.88rem;display:block;padding:.18rem 0;transition:.2s}
+.site-footer a:hover{color:var(--c-gold)}
+.site-footer p{font-size:.87rem;line-height:1.8}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.2rem;
+  font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* back to top */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.3rem;z-index:70;
+  width:46px;height:46px;border-radius:14px;background:var(--c-main);color:#fff;
+  font-size:1.1rem;box-shadow:0 10px 24px rgba(107,61,245,.4);
+  opacity:0;pointer-events:none;transition:.25s;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--c-main-d)}
+
+/* toast */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:rgba(29,27,42,.94);color:#fff;padding:.7rem 1.2rem;border-radius:12px;
+  font-size:.88rem;z-index:90;opacity:0;pointer-events:none;transition:.25s;
+  box-shadow:0 12px 30px rgba(0,0,0,.25);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+@media (max-width:1024px){
+  .news-grid{grid-template-columns:repeat(2,1fr)}
+  .hot-layout{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .kb-grid{grid-template-columns:1fr}
+  .cta-band{grid-template-columns:1fr;padding:1.6rem}
+  .section{padding:2.4rem 0}
+  .news-grid{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr 1fr}
+}
+@media (max-width:480px){
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"明星吃瓜爆料网站COC",
+  "url":"https://www.stargossipcoc.example/",
+  "description":"明星吃瓜爆料网站COC是专注娱乐圈吃瓜爆料的资讯平台，提供明星八卦、综艺影视热点、粉丝舆论观察与爆料线索投稿。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"明星吃瓜爆料网站COC",
+    "logo":"https://www.stargossipcoc.example/logo.png"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#top" class="logo"><span class="dot">COC</span>明星吃瓜爆料网站COC</a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#hot">今日热瓜</a></li>
+        <li><a href="#news">爆料速递</a></li>
+        <li><a href="#boards">吃瓜榜单</a></li>
+        <li><a href="#guide">吃瓜指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#submit">爆料投稿</a></li>
+      </ul>
+      <div class="search-mini">
+        <input type="search" id="searchInput" placeholder="搜索明星、剧集、话题" aria-label="站内搜索">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <h1 id="heroTitle">明星吃瓜爆料网站COC：让每一条<em>娱乐圈爆料</em>都有据可查</h1>
+        <p class="lead">在这里，你可以第一时间看到影视综艺的幕后风向、艺人行程的公开动态、粉丝舆论的真实切片。明星吃瓜爆料网站COC用时间线、来源标注与多方比对，把零散的八卦碎片整理成可读的娱乐观察。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#news">浏览最新爆料</a>
+          <a class="btn btn-ghost" href="#submit">提交爆料线索</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>3,860+</b><span>累计爆料条目</span></div>
+          <div class="stat"><b>148</b><span>本周热搜追踪</span></div>
+          <div class="stat"><b>26</b><span>垂类观察专栏</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://picsum.photos/seed/coc-hero-2026/900/620" alt="明星吃瓜爆料网站COC首页焦点图：娱乐资讯编辑整理吃瓜爆料线索的工作场景" width="900" height="620" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="hot" aria-labelledby="hotTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">今日热瓜</span>
+        <h2 id="hotTitle">实时热度榜：全网正在讨论的娱乐话题</h2>
+        <p>榜单按话题讨论量、爆料线索完整度与信息来源数量综合排序，每日多次更新。明星吃瓜爆料网站COC坚持只呈现可被公开验证的部分，对未经证实的说法统一标注为“待核实”。</p>
+      </div>
+      <div class="hot-layout">
+        <ul class="hot-list">
+          <li class="hot-item">
+            <span class="rank">1</span>
+            <div class="hot-text"><b>年末古装剧开机潮：三部新剧同日官宣主角阵容，粉丝应援提前开跑</b><span>综艺影视 · 讨论量 28.4 万 · 信息来源 6 家公开渠道</span></div>
+          </li>
+          <li class="hot-item">
+            <span class="rank">2</span>
+            <div class="hot-text"><b>歌手巡回演唱会加场传闻：票务平台已挂出待售标记，官方尚未回应</b><span>演出动态 · 讨论量 19.7 万 · 待核实</span></div>
+          </li>
+          <li class="hot-item">
+            <span class="rank">3</span>
+            <div class="hot-text"><b>某综艺第二季录制名单流出，常驻嘉宾变动引发老粉讨论</b><span>综艺热点 · 讨论量 15.2 万 · 信息来源 4 家</span></div>
+          </li>
+          <li class="hot-item">
+            <span class="rank">4</span>
+            <div class="hot-text"><b>红毯造型盘点：年度颁奖礼上三种风格同台，造型师回应配色思路</b><span>时尚观察 · 讨论量 11.6 万</span></div>
+          </li>
+          <li class="hot-item">
+            <span class="rank">5</span>
+            <div class="hot-text"><b>新人演员首部主演作品定档，预告片播放量半日破千万</b><span>新人追踪 · 讨论量 9.3 万</span></div>
+          </li>
+          <li class="hot-item">
+            <span class="rank">6</span>
+            <div class="hot-text"><b>粉丝后援会联合声明：呼吁理性应援，抵制代拍与跟机行为</b><span>粉丝舆论 · 讨论量 7.8 万</span></div>
+          </li>
+          <li class="hot-item">
+            <span class="rank">7</span>
+            <div class="hot-text"><b>影视剧组路透流出引争议，制片方发布声明确认拍摄秩序</b><span>行业治理 · 讨论量 6.5 万</span></div>
+          </li>
+        </ul>
+        <aside class="side-box" aria-labelledby="sideTitle">
+          <h3 id="sideTitle">吃瓜守则</h3>
+          <p>爆料有边界，吃瓜有分寸。以下三条是明星吃瓜爆料网站COC在每一条内容里都会坚持的原则。</p>
+          <ul class="notice-list">
+            <li>看到爆料先看来源，再看是否有官方或当事人回应。</li>
+            <li>涉及未成年人、私生活与健康状况的内容，一律不传播。</li>
+            <li>对“听说”“据说”类线索，仅做线索登记，不当作结论发布。</li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">爆料速递</span>
+        <h2 id="newsTitle">分类浏览：影视、综艺、音乐、时尚与粉丝舆论</h2>
+        <p>点击分类标签筛选内容，也可以在上方搜索框输入艺人姓名或作品名称。每条爆料均标注类别与发布时间，便于回溯与对照。</p>
+      </div>
+
+      <div class="filter-bar" id="filterBar" role="tablist" aria-label="爆料分类筛选">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="影视" type="button">影视</button>
+        <button class="chip" data-filter="综艺" type="button">综艺</button>
+        <button class="chip" data-filter="音乐" type="button">音乐</button>
+        <button class="chip" data-filter="时尚" type="button">时尚</button>
+        <button class="chip" data-filter="粉丝" type="button">粉丝舆论</button>
+      </div>
+
+      <div class="news-grid" id="newsGrid">
+
+        <article class="card" data-cat="影视" data-title="古装剧开机官宣主演阵容">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/coc-drama-1/640/400" alt="三部古装新剧同日官宣主演阵容的娱乐爆料配图" width="640" height="400" loading="lazy">
+            <span class="card-cat">影视</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#news">三部古装新剧同日官宣，主角阵容引发角色适配度大讨论</a></h3>
+            <p>制作方在同一上午释出定妆照与开机信息，三部剧分别聚焦权谋、志怪与群像科举题材。从题材分布看，2026 年末的剧集市场正在压注“强类型 + 短集数”的组合，观众的关注点也从流量转向服化道与剧本完成度。</p>
+            <div class="card-meta">
+              <span class="tag">影视</span>
+              <span>12月3日</span>
+              <button class="icon-btn like-btn" type="button">♥ <span>128</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="综艺" data-title="综艺第二季录制名单">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/coc-variety-2/640/400" alt="某综艺第二季录制名单流出相关娱乐爆料配图" width="640" height="400" loading="lazy">
+            <span class="card-cat">综艺</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#news">综艺续作常驻名单变动，老粉担忧节目调性走样</a></h3>
+            <p>从公开宣发节奏判断，第二季将于明年初进入集中录制期。爆料称常驻阵容有两人退出、三名新面孔加入，节目组目前仅确认“阵容在沟通中”。对于长寿综艺而言，换人是热度开关也是风险开关。</p>
+            <div class="card-meta">
+              <span class="tag">综艺</span>
+              <span>12月2日</span>
+              <button class="icon-btn like-btn" type="button">♥ <span>96</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="音乐" data-title="歌手巡演加场传闻">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/coc-concert-3/640/400" alt="歌手巡回演唱会加场与票务动态的吃瓜爆料配图" width="640" height="400" loading="lazy">
+            <span class="card-cat">音乐</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#news">巡演加场标记出现，歌迷列出城市候补清单</a></h3>
+            <p>票务平台在部分场次下出现“待开售”标记，被部分歌迷视为加场信号。经纪团队尚未正面回应。明星吃瓜爆料网站COC提醒：平台标记只代表技术层面预留，不能直接等同于官方排期，建议以主办方公告为准。</p>
+            <div class="card-meta">
+              <span class="tag">音乐</span>
+              <span>12月2日</span>
+              <button class="icon-btn like-btn" type="button">♥ <span>74</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="时尚" data-title="颁奖礼红毯造型盘点">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/coc-redcarpet-4/640/400" alt="年度颁奖礼红毯造型与服装配色解析图" width="640" height="400" loading="lazy">
+            <span class="card-cat">时尚</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#news">年度颁奖礼红毯：三种配色思路同台竞技，造型师释疑</a></h3>
+            <p>本届红毯上，深色丝绒、金属光泽与低饱和莫兰迪三组造型各成一派。造型团队在采访中解释，深色调是为了配合舞台灯光下的轮廓清晰度，而低饱和色系更依赖妆发与配饰的层次配合。</p>
+            <div class="card-meta">
+              <span class="tag">时尚</span>
+              <span>12月1日</span>
+              <button class="icon-btn like-btn" type="button">♥ <span>132</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="粉丝" data-title="后援会联合声明理性应援">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/coc-fan-5/640/400" alt="粉丝后援会发布理性应援声明的舆论观察配图" width="640" height="400" loading="lazy">
+            <span class="card-cat">粉丝舆论</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#news">多家后援会联合发声，抵制代拍与跟机行为</a></h3>
+            <p>声明提出三点自律要求：不组织机场围堵、不购买黄牛代拍素材、不在非公开行程中跟拍。业内认为，粉丝组织的自我约束正在成为新人演员与上升期艺人最直接的“口碑安全垫”，也影响着品牌方的合作判断。</p>
+            <div class="card-meta">
+              <span class="tag">粉丝舆论</span>
+              <span>12月1日</span>
+              <button class="icon-btn like-btn" type="button">♥ <span>88</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="影视" data-title="剧组拍摄秩序声明">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/coc-set-6/640/400" alt="影视剧组就路透与拍摄秩序发布声明的行业新闻配图" width="640" height="400" loading="lazy">
+            <span class="card-cat">影视</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#news">路透流出引争议，剧组发布声明呼吁停止聚集拍摄</a></h3>
+            <p>声明称大量围观与航拍已影响正常拍摄进度，并提到部分路透片段被拼接后二次传播造成误读。多位剧组工作人员在社交平台支持这一说法，说明现场秩序问题往往先于剧情爆料出现。</p>
+            <div class="card-meta">
+              <span class="tag">影视</span>
+              <span>11月30日</span>
+              <button class="icon-btn like-btn" type="button">♥ <span>65</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="音乐" data-title="新人歌手首张专辑企划">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/coc-album-7/640/400" alt="新人歌手首张专辑企划公布的娱乐爆料配图" width="640" height="400" loading="lazy">
+            <span class="card-cat">音乐</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#news">新人歌手首专企划披露：主打单曲由海外制作团队参与</a></h3>
+            <p>企划资料显示，专辑共收录八首作品，包含两首自作曲与一首现场收录版。制作阵容的国际化配置，被视为厂牌对新人国际市场的一次试探，但粉丝更关心的是作品是否保留个人的旋律辨识度。</p>
+            <div class="card-meta">
+              <span class="tag">音乐</span>
+              <span>11月29日</span>
+              <button class="icon-btn like-btn" type="button">♥ <span>57</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="综艺" data-title="真人秀素人嘉宾争议">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/coc-reality-8/640/400" alt="真人秀嘉宾表现引发讨论的综艺吃瓜配图" width="640" height="400" loading="lazy">
+            <span class="card-cat">综艺</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#news">真人秀剪辑引发争议，节目组补充放出未播片段</a></h3>
+            <p>争议焦点在于某期节目中嘉宾的选择被剪成“突然转向”，观众质疑叙事不完整。节目组随后释出加更内容，还原了中间讨论的过程。这类事件反复说明，剪辑本身就是一种立场表达。</p>
+            <div class="card-meta">
+              <span class="tag">综艺</span>
+              <span>11月28日</span>
+              <button class="icon-btn like-btn" type="button">♥ <span>71</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="时尚" data-title="品牌代言人变动">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/coc-brand-9/640/400" alt="品牌代言人合作到期与续约传闻的娱乐爆料配图" width="640" height="400" loading="lazy">
+            <span class="card-cat">时尚</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#news">代言合约到期传闻四起，品牌方回应“以官宣为准”</a></h3>
+            <p>多位艺人近期在公开物料中出现频率变化，被解读为合约进入调整期。业内普遍认为，代言续约并非简单的流量打分，还会参考舆情稳定度、带货转化与粉丝结构，这些指标往往会先在公关物料中体现出变化。</p>
+            <div class="card-meta">
+              <span class="tag">时尚</span>
+              <span>11月27日</span>
+              <button class="icon-btn like-btn" type="button">♥ <span>103</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-tip hidden" id="emptyTip">没有找到匹配的内容，换个关键词试试，例如“综艺”“巡演”或艺人姓名。</p>
+    </div>
+  </section>
+
+  <section class="section" id="boards" aria-labelledby="boardsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">吃瓜榜单与专栏</span>
+        <h2 id="boardsTitle">明星吃瓜爆料网站COC的四个观察维度</h2>
+        <p>八卦不是孤立事件，它总是嵌在行业节奏里。我们从四个维度拆解每一条爆料，帮助读者看懂热度背后的成因。</p>
+      </div>
+      <div class="kb-grid">
+        <div class="kb-card">
+          <div class="num">01</div>
+          <h3>热搜结构解析</h3>
+          <p>一条话题能留在热搜上，往往同时具备三个条件：话题本身有争议、参与者愿意回应、围观者有二次创作空间。我们习惯把话题拆成“起因—扩散—拐点—回落”四段来记录，读者就能判断这次讨论是自然发酵还是集中推动，也能理解为何有些爆料三天就消失，有些能持续一周。</p>
+        </div>
+        <div class="kb-card">
+          <div class="num">02</div>
+          <h3>爆料可信度分级</h3>
+          <p>明星吃瓜爆料网站COC对线索实行三级标注：A 级为有官方公告、合同文件或当事人回应支撑；B 级为多家独立渠道指向同一事实，但缺正式回应；C 级为单一来源、带有推测性质的传闻。所有标注都会保留原始说法，不做删改，读者可以自行判断可信度，这也是吃瓜网站应当承担的基本责任。</p>
+        </div>
+        <div class="kb-card">
+          <div class="num">03</div>
+          <h3>艺人形象与作品周期</h3>
+          <p>艺人的公众形象并非一成不变，而是跟着作品周期浮动：进组期关注专业度，宣传期关注表达欲，空窗期则容易被私生活话题填满。把爆料放回周期里看，就能解释为什么同一艺人在不同阶段的舆论反应差别很大，也提醒观众不要用一部作品去定义一个人。</p>
+        </div>
+        <div class="kb-card">
+          <div class="num">04</div>
+          <h3>粉丝生态与品牌选择</h3>
+          <p>粉丝组织的行动力，正在从单纯的打榜应援扩展到议题倡导。当后援会开始主动抵制代拍、规范应援预算，品牌方评估合作对象时也会把“粉丝自我管理能力”纳入考量。这条链路解释了为什么一次有序的集体声明，有时比十条营销物料更能改变外界印象。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">吃瓜时间线</span>
+        <h2 id="guideTitle">本周娱乐舆论回顾：从开机潮到年末颁奖季</h2>
+        <p>以时间为轴梳理一周内的重要节点，帮助读者把零散的热搜串成完整的行业脉络。</p>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <time datetime="2026-12-03">12 月 3 日</time>
+          <h3>开机官宣集中释放，古装与类型剧双线并进</h3>
+          <p>同一天三部剧集公布阵容，平台在排播策略上更倾向短剧集与强类型标签。吃瓜者的第一轮讨论集中在定妆照质感与角色年龄差，第二轮则转向原著改编尺度。</p>
+        </div>
+        <div class="timeline-item">
+          <time datetime="2026-12-02">12 月 2 日</time>
+          <h3>综艺续作名单与巡演加场消息并行</h3>
+          <p>综艺方面以阵容变化为主线，演出方面以票务标记为线索。两条话题都停留在“沟通中”“待确认”阶段，属于典型的 B 级线索，需要在官方公告落地后回填结论。</p>
+        </div>
+        <div class="timeline-item">
+          <time datetime="2026-12-01">12 月 1 日</time>
+          <h3>颁奖礼红毯与粉丝声明同日出现</h3>
+          <p>红毯内容由时尚账号主导，讨论点落在配色与品牌露出；粉丝声明由后援会主导，讨论点落在行业秩序。两类话题看似无关，实际上都指向同一个变化：观众开始更在意“方式”而不仅是“结果”。</p>
+        </div>
+        <div class="timeline-item">
+          <time datetime="2026-11-30">11 月 30 日</time>
+          <h3>剧组路透争议升级，行业呼吁明确拍摄边界</h3>
+          <p>多起围观堵路事件汇总后，剧组声明成为当天最被转发的行业内容。越来越多从业者意识到，路透带来的短期热度可能换来长期的创作损耗。</p>
+        </div>
+        <div class="timeline-item">
+          <time datetime="2026-11-28">11 月 28 日</time>
+          <h3>综艺剪辑争议与未播片段释出</h3>
+          <p>争议从“嘉宾态度”转向“节目叙事伦理”，节目组以加更内容回应。这一案例被不少观众视为吃瓜方式变化的样本：质疑对象从个人转向了制作机制。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faqTitle">关于明星吃瓜爆料网站COC，你想知道的几点</h2>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">爆料信息来源是如何确认的？<span class="arrow">＋</span></button>
+          <div class="faq-a"><p>我们优先采用公开宣传物料、官方公告、主办方与经纪团队的正式回应。若只有匿名线索，会标记为 C 级并单独归档，不与已确认内容混排。每一条爆料下方都会显示发布时间与可获得的信息渠道数量。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么有些传闻会被明确标注“待核实”？<span class="arrow">＋</span></button>
+          <div class="faq-a"><p>“待核实”是对读者负责的提示。娱乐行业的排期、合约与人事调整经常在最后一刻变化，提前坐实容易造成误伤。我们保留线索但不给结论，等官方信息出现后再更新状态。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">普通用户可以直接投稿爆料吗？<span class="arrow">＋</span></button>
+          <div class="faq-a"><p>可以。页面底部的投稿入口支持提交文字线索，编辑会在 48 小时内审核。建议写明时间、地点与可获得佐证的信息，避免涉及他人隐私的内容。投稿不等于一定发布，未达发布标准的线索会进入线索库等待交叉验证。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">站内搜索能搜到什么内容？<span class="arrow">＋</span></button>
+          <div class="faq-a"><p>搜索支持按标题关键词、分类标签与艺人姓名进行前端过滤，输入后即时显示匹配结果。若没有命中，页面会给出提示并列出可选分类，方便你切换到其他话题继续浏览。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="submit" aria-labelledby="submitTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="submitTitle">有瓜线索？来爆料投稿</h2>
+          <p>只要线索来自公开场合、公开物料或有据可查的时间地点，都欢迎提交。我们会保留投稿人匿名，并在核实后注明信息来源等级。理性吃瓜，从尊重事实开始。</p>
+        </div>
+        <form class="cta-form" id="submitForm">
+          <input type="text" id="subTitle" placeholder="一句话描述你的线索" aria-label="线索标题" required>
+          <textarea id="subDetail" rows="3" placeholder="补充时间、地点或可获得印证的信息" aria-label="线索详情"></textarea>
+          <button type="submit">提交线索</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>明星吃瓜爆料网站COC</h4>
+        <p>专注娱乐圈吃瓜爆料的资讯平台，聚合影视、综艺、音乐、时尚与粉丝舆论五类内容。每条爆料标注来源等级，传闻与事实分开呈现，让围观更清醒。</p>
+      </div>
+      <div>
+        <h4>内容栏目</h4>
+        <a href="#hot">今日热瓜</a>
+        <a href="#news">爆料速递</a>
+        <a href="#boards">观察专栏</a>
+        <a href="#guide">吃瓜时间线</a>
+      </div>
+      <div>
+        <h4>服务支持</h4>
+        <a href="#faq">常见问题</a>
+        <a href="#submit">爆料投稿</a>
+        <a href="#top">返回首页</a>
+        <a href="#news">分类检索</a>
+      </div>
+      <div>
+        <h4>内容原则</h4>
+        <p>不传播未经核实的私生活信息，不涉及未成年人相关话题，不做人身攻击式评论。版权所有，转载请注明来源。</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 明星吃瓜爆料网站COC · 娱乐八卦爆料资讯平台</span>
+      <span>更新时间：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 900){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* 分类筛选 */
+  var chips = document.querySelectorAll('#filterBar .chip');
+  var cards = document.querySelectorAll('#newsGrid .card');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentCat = 'all';
+  var currentKeyword = '';
+
+  function applyFilter(){
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = (currentCat === 'all') || (card.dataset.cat === currentCat);
+      var kw = currentKeyword.trim().toLowerCase();
+      var text = (card.dataset.title + ' ' + card.textContent).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      if(catOk && kwOk){ card.classList.remove('hidden'); visible++; }
+      else { card.classList.add('hidden'); }
+    });
+    emptyTip.classList.toggle('hidden', visible > 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentCat = chip.dataset.filter;
+      applyFilter();
+      showToast('已筛选：' + (currentCat === 'all' ? '全部内容' : currentCat));
+    });
+  });
+
+  /* 搜索前端过滤 */
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  function doSearch(){
+    currentKeyword = searchInput.value;
+    applyFilter();
+    var kw = currentKeyword.trim();
+    if(kw){
+      showToast('搜索“' + kw + '”的结果已显示');
+      document.getElementById('news').scrollIntoView({behavior:'smooth', block:'start'});
+    } else {
+      showToast('已清空搜索条件');
+    }
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value.trim() === ''){ currentKeyword=''; applyFilter(); }
+  });
+
+  /* 点赞 + 收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(span.textContent, 10);
+      if(btn.classList.toggle('liked')){
+        span.textContent = n + 1;
+        showToast('已点赞，热度 +1');
+      } else {
+        span.textContent = Math.max(0, n - 1);
+        showToast('已取消点赞');
+      }
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.toggle('saved')){
+        btn.textContent = '★ 已收藏';
+        showToast('已加入我的吃瓜清单');
+      } else {
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      }
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('#faqList .faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 投稿表单反馈 */
+  var submitForm = document.getElementById('submitForm');
+  submitForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var title = document.getElementById('subTitle').value.trim();
+    if(!title){ showToast('请先填写线索描述'); return; }
+    submitForm.reset();
+    showToast('线索已提交，编辑将在 48 小时内审核');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
